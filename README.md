@@ -64,7 +64,9 @@ attribution and under the same license. See *Attribution* below.
       "readiness": "NOT_TESTED",          // TESTED | IN_DEVELOPMENT | NOT_TESTED | GENERIC
       "source": "OBDb (CC BY-SA 4.0) …",
       "prefers29Bit": false, "vwVariant": "MQB",   // VW group only
-      "minApp": 76 }                      // optional: oldest app versionCode that may use this entry
+      "minApp": 76,                       // optional: oldest app versionCode that may use this entry
+      "nominalAh": 41, "nominalKwh": 11.3 } // optional: battery capacity when new (cell Ah; usable kWh),
+                                          // only when every pack sold under this model has it
   ],
   "wmi": { "Toyota": ["JTD", "SB1", …] }, // VIN prefixes per brand
   "tables": {                             // one per platform, see below

@@ -34,6 +34,7 @@ for (const m of db.models || []) {
   if (!READINESS.includes(m.readiness)) err(`${m.id}: readiness ${m.readiness}`);
   if (typeof m.name !== 'string' || typeof m.brand !== 'string') err(`${m.id}: name/brand`);
   if (m.vwVariant && !['MQB', 'MLB', 'ETRON'].includes(m.vwVariant)) err(`${m.id}: vwVariant`);
+  for (const k of ['nominalAh', 'nominalKwh']) if (m[k] !== undefined && !(typeof m[k] === 'number' && m[k] > 0 && m[k] < 500)) err(`${m.id}: ${k}`);
 }
 if (!db.models.some((m) => m.id === 'other' && m.platform === 'GENERIC')) err('generic "other" car missing');
 for (const [brand, codes] of Object.entries(db.wmi || {})) for (const c of codes) if (!/^[A-Z0-9]{3}$/.test(c)) err(`VIN prefix ${brand}: ${c}`);

@@ -184,7 +184,8 @@
    "years": "2022–",
    "platform": "STELLANTIS",
    "readiness": "TESTED",
-   "source": "Stellantis identifiers from Esco EV OBD Scanner (CC BY 4.0); plug-in hybrid formulas worked out on a Citroën C5 X Hybrid"
+   "source": "Stellantis identifiers from Esco EV OBD Scanner (CC BY 4.0); plug-in hybrid formulas worked out on a Citroën C5 X Hybrid",
+   "nominalAh": 41
   },
   {
    "id": "citroen-c5-aircross-hybrid",
