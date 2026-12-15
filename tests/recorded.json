@@ -422,7 +422,31 @@
    "data": "009E",
    "expect": {
     "SOC, raw": 39.5,
-    "Dashboard % (estimated)": 24.183
+    "Dashboard % (estimated)": 24.233
+   },
+   "variant": "PHEV"
+  },
+  {
+   "car": "Citroën C5 X Hybrid 2022 (LG Chem PHEV unit, Veen Auto), car showed 41 %",
+   "table": "STELLANTIS",
+   "unit": "bms",
+   "id": "D810",
+   "data": "00CE",
+   "expect": {
+    "SOC, raw": 51.5,
+    "Dashboard % (estimated)": 40.512
+   },
+   "variant": "PHEV"
+  },
+  {
+   "car": "Citroën C5 X Hybrid 2022 (LG Chem PHEV unit, Veen Auto), car showed 81 %",
+   "table": "STELLANTIS",
+   "unit": "bms",
+   "id": "D810",
+   "data": "0143",
+   "expect": {
+    "SOC, raw": 80.75,
+    "Dashboard % (estimated)": 80.193
    },
    "variant": "PHEV"
   },
