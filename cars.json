@@ -3875,7 +3875,8 @@
      "decimals": 0,
      "rate": "NORMAL",
      "fmt": {
-      "len": 8
+      "len": 8,
+      "sign": true
      },
      "key": "bms.D877",
      "variants": [
@@ -3906,7 +3907,8 @@
      "decimals": 0,
      "rate": "NORMAL",
      "fmt": {
-      "len": 8
+      "len": 8,
+      "sign": true
      },
      "key": "bms.D817",
      "variants": [

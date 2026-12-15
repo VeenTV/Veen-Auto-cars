@@ -493,6 +493,28 @@
    "variant": "PHEV"
   },
   {
+   "car": "Citroën C5 X Hybrid 2022 (LG Chem PHEV unit, Veen Auto), -13 °C outside",
+   "table": "STELLANTIS",
+   "unit": "bms",
+   "id": "D877",
+   "data": "FA",
+   "expect": {
+    "Battery temp, average": -6
+   },
+   "variant": "PHEV"
+  },
+  {
+   "car": "Citroën C5 X Hybrid 2022 (LG Chem PHEV unit, Veen Auto), -13 °C outside",
+   "table": "STELLANTIS",
+   "unit": "bms",
+   "id": "D817",
+   "data": "FA",
+   "expect": {
+    "Battery temp, max": -6
+   },
+   "variant": "PHEV"
+  },
+  {
    "car": "Citroën C5 X Hybrid 2022 (LG Chem PHEV unit, Veen Auto)",
    "table": "STELLANTIS",
    "unit": "bms",
